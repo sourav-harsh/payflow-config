@@ -22,7 +22,7 @@ spring:
 eureka:
   client:
     service-url:
-      defaultZone: http://eureka:${EUREKA_PASSWORD:eurekapass}@localhost:8761/eureka/
+      defaultZone: http://eureka:${EUREKA_PASSWORD:eurekapass}@discovery-service:8761/eureka/
     register-with-eureka: true
     fetch-registry: true
   instance:
